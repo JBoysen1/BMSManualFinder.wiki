@@ -20,7 +20,7 @@ The first time the program is run, an index needs to be built. Press the Build I
 # Searching
 Enter a word or a phrase in the search box and press Enter or push the Search button. This will look for that particular word or phrase throughout the manuals.
 
-To widen the search, try the Proximity or the Flex search options. They search for manual sections where the search words are close to each other but not necessarily contiguous. Flex does not require all words in the phrase to be present, just most of them. As such, Flex will give the most hits. A pro-tip is to try Proximity first for fewer but more accurate results, then Flex for the widest search possible.
+To widen the search, try the Proximity or the Flex search options. They search for manual sections where the search words are close to each other but not necessarily adjacent. Flex does not require all words in the phrase to be present, just most of them. As such, Flex will give the most hits. A pro-tip is to try Proximity first for fewer but more accurate results, then Flex for the widest search possible.
 
 
 # Details and configuration
