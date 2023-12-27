@@ -1,0 +1,27 @@
+# Welcome to BMS Manual Finder
+If you have ever wanted to be able to search across the Falcon BMS manuals to find information, try this out! 
+
+Search for words or phrases or use "fuzzy" search to locate sections where keywords appear. Search results tell you what page in what manual to look at, or why not just press the link to open the page in a browser of choice.
+
+![image](https://github.com/JBoysen1/BMSManualFinder/assets/19960057/6d950d15-e5ab-4153-bec9-250cf51e1668)
+
+
+# Installation
+Extract (unzip) to any location. Do try and avoid C:\Program Files\ or C:\Program Files (86)\, since this will require always running with admin rights (elevation)
+
+
+# First launch
+Run the application "BMSManualFinder.exe"
+The first time the program is run, an index needs to be built. Press the Build Index button and wait - it should take no more than 30 seconds.
+
+
+# Searching
+Enter a word or a phrase in the search box and press Enter or push the Search button. This will look for that particular word or phrase throughout the manuals.
+
+To widen the search, try the Proximity search or the Flex search options. They search for manual sections where the search words are close to each other. Flex does not require all words in the phrase to be present, just most of them.
+
+
+# Details and configuration
+By default, the tool searches the 6 main manuals in the "Docs\00 BMS Manuals folder" and the -1 and -34 manuals for the F-16 and the F-15. You can adjust which manuals the tool should search through by editing the Config\ManualList.cfg file. Note that any modifications of this file requires the index to be rebuilt.
+
+Deep links to manual pages that open in a browser of choice require that the path to the browser executable is valid. The file Config\Browser.cfg can be modified to make sure the deep-link feature works. Note that not all 3 suggested browsers (Firefox, Chrome and Edge) need to be available. If only one of them is installed, one line in Config\Browser.cfg will allow for deep-links to that browser to work.
