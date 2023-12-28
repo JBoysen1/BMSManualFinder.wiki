@@ -24,7 +24,9 @@ To widen the search, try the Proximity or the Flex search options. They search f
 
 
 # Details and configuration
-By default, the tool searches the 6 main manuals in the "Docs\00 BMS Manuals folder" and the -1 and -34 manuals for the F-16 and the F-15. You can adjust which manuals the tool should search by editing the Config\ManualList.cfg file. Note that any modifications of this file requires the index to be rebuilt upon next launch.
+By default, the tool searches through 10 Falcon BMS manuals - the 6 main manuals in the "Docs\00 BMS Manuals folder" and the -1 and -34 manuals for the F-16 and the F-15. You can adjust which manuals the tool should search by editing the Config\ManualList.cfg file. Note that any modifications of this file requires the index to be rebuilt upon next launch.
+
+With the standard 10 manuals to search through, the application can require use of up to 500 Mb of RAM - the heaviest use is when the index is built on initial launch. Subsequent launches require about half of that.
 
 Deep links to allow manual pages to open in a browser of choice require that the path to the browser executable is valid. The file Config\Browser.cfg can be modified to make sure the deep-link feature works.
 
