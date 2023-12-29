@@ -20,14 +20,14 @@ The first time the program is run, an index needs to be built. Press the Build I
 # Searching
 Enter a word or a phrase in the search box and press Enter or push the Search button. This will look for that particular word or phrase throughout the manuals.
 
-To widen the search, try the Proximity or the Flex search options. They search for manual sections where the search words are close to each other but not necessarily adjacent. Flex does not require all words in the phrase to be present, just most of them. As such, Flex will give the most hits. A pro-tip is to try Proximity first for fewer but more accurate results, then Flex for the widest search possible.
+To widen the search, try the Proximity or the Flex search options. They search for manual sections where the search words are close but not necessarily adjacent. Flex does the same thing but does not require all words in the phrase to be present, just most of them. As such, Flex will give the most hits. A pro-tip is to try Proximity first for fewer but more accurate results, then Flex for the widest search possible.
 
 
 # Details and configuration
-By default, the tool searches through 10 Falcon BMS manuals - the 6 main manuals in the "Docs\00 BMS Manuals folder" and the -1 and -34 manuals for the F-16 and the F-15. You can adjust which manuals the tool should search by editing the Config\ManualList.cfg file. Note that any modifications of this file requires the index to be rebuilt upon next launch.
+By default, the tool searches through 10 Falcon BMS manuals - the 6 main manuals in the "Docs\00 BMS Manuals folder" and the -1 and -34 manuals for the F-16 and the F-15. You can adjust which manuals the tool should search by editing the "\Config\ManualList.cfg" file. Note that any modifications of this file requires the index to be rebuilt upon next launch.
 
-With the standard 10 manuals to search through, the application can require use of up to 500 Mb of RAM - the heaviest use is when the index is built on initial launch. Subsequent launches require about half of that.
+With the standard 10 manuals to search through, the application can require use of up to 500 Mb of RAM while building the index. Subsequent launches require about half of that.
 
-Deep links to allow manual pages to open in a browser of choice require that the path to the browser executable is valid. The file Config\Browser.cfg can be modified to make sure the deep-link feature works.
+Deep links to allow manual pages to open in a browser of choice require that the path in "\Config\Browser.cfg" to the browser executable is valid. If the paths in the file do not match the installs on your PC, the file should be modified to make the deep-link feature work.
 
-Right now Browser.cfg must have an entry for each of the 3 mentioned browsers, but not all 3 suggested browsers (Firefox, Chrome and Edge) need to be installed. If only one of them is installed, just make sure that the line in Config\Browser.cfg for that browser contains a path to a valid executable. (This is work-in-progress right now. Later on, the plan is to let Browser.cfg fully decide which browsers can be used for lookup. This would be useful on systems where none of the three browsers are available but, eg. Opera is available.)
+Right now Browser.cfg must have an entry for each of the 3 mentioned browsers, but not all 3 suggested browsers (Firefox, Chrome and Edge) need to be installed. If only one of them is installed, just make sure that the line in Browser.cfg for that browser contains a path to a valid executable. (This is work-in-progress right now. Later on, the plan is to let Browser.cfg fully decide which browsers can be used for lookup. This would be useful on systems where none of the three browsers are available but, eg. Opera is available).
