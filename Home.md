@@ -14,7 +14,7 @@ Extract (unzip) to any location. Do try and avoid C:\Program Files\ or C:\Progra
 
 # First launch
 Run the application "BMSManualFinder.exe"
-The first time the program is run, an index needs to be built. Press the Build Index button and wait for an "Index OK" message - it should take no more than 30 seconds. Next time the program is launched, the index is available and does not need to be built again.
+The first time the program is run, an index needs to be built. Press the Build Index button and wait for an "Index OK" message - it should take no more than 30 seconds. Next time the program is launched, the index is ready and does not need to be built again.
 
 
 # Searching
