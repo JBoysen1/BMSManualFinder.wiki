@@ -22,6 +22,12 @@ Enter a word or a phrase in the search box and press Enter or push the Search bu
 
 To widen the search, try the Proximity or the Flex search options. They search for manual sections where the search words are close but not necessarily adjacent. Flex does the same thing but does not require all words in the phrase to be present, just most of them. As such, Flex will give the most hits. A pro-tip is to try Proximity first for fewer but more accurate results, then Flex for the widest search possible.
 
+Below is an example of this versatility where info is wanted about the campaign priorities settings. The first search with the phrase "campaign priorities" yields no results, since those words are never stated right next to each other in the manuals. But turn on Proximity Search and the requested info appears:
+
+![image](https://github.com/JBoysen1/BMSManualFinder/assets/19960057/771b346a-c7b6-4401-8374-f60757380a22)
+
+![image](https://github.com/JBoysen1/BMSManualFinder/assets/19960057/69e13ab3-908f-4683-b007-374ced1a8c42)
+
 
 # Details and configuration
 By default, the tool searches through 10 Falcon BMS manuals - the 6 main manuals in the "Docs\00 BMS Manuals folder" and the -1 and -34 manuals for the F-16 and the F-15. You can adjust which manuals the tool should search by editing the "\Config\ManualList.cfg" file. Note that any modifications of this file requires the index to be rebuilt upon next launch.
