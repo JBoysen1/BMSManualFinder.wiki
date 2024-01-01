@@ -42,3 +42,6 @@ The 3 suggested browsers (Firefox, Chrome and Edge) have all been tested as able
 Deep links for browsers require that the path in "\Config\Browser.cfg" to the browser executable is valid. If the paths in the file do not match the installs on your PC, the file can be modified to make the deep-link feature work.
 
 Right now Browser.cfg must have an entry for each of the 3 mentioned browsers, but not all 3 suggested browsers (Firefox, Chrome and Edge) need to be installed. If only one of them is installed, just make sure that the line in Browser.cfg for that browser contains a path to a valid executable. (This is work-in-progress right now. Later on, the plan is to let Browser.cfg fully decide which browsers can be used for lookup. This would be useful on systems where none of the three browsers are available but, eg. Opera is available).
+
+# Other resources
+The app has been announced on the Falcon BMS forums - please use that for issue reporting: https://forum.falcon-bms.com/topic/26457/bms-manual-search
