@@ -7,7 +7,7 @@ Search for words or phrases or use "fuzzy" search to locate sections that contai
 
 
 # Installation
-Find releases here: https://github.com/JBoysen1/BMSManualFinder/releases/tag/v1.0-beta.4
+Find releases here: https://github.com/JBoysen1/BMSManualFinder/releases/tag/v1.0-beta.5
 
 Extract (unzip) to any location. Do try and avoid C:\Program Files\ or C:\Program Files (86)\\, since this will require always running with admin rights (elevation).
 
@@ -15,9 +15,13 @@ Extract (unzip) to any location. Do try and avoid C:\Program Files\ or C:\Progra
 # First launch
 Run the application "BMSManualFinder.exe"
 
-The first time the program is run, an index needs to be built. Check the path on the upper left. If you have BMS installed the path should be pre-filled and valid. If you run on a separate machine with the Docs copied over, please fill out the path to the BMS Docs Folder of your choice.
+The first time the program is run, an index needs to be built. Check the path on the upper left. If you have BMS installed, the path should be pre-filled and valid. If you run on a separate machine with the BMS Docs copied over, please fill out the path to the BMS Docs Folder of your choice.
 
-Then press the Build Index button and wait for an "Index OK" message - it should take no more than 30 seconds. Next time the program is launched, the index is ready and does not need to be built again.
+Then press the Build Index button and wait for an "Index OK" message - it should take no more than 30-40 seconds.
+
+
+# Next launch
+If the index was built as part of first launch, the index is ready and does not need to be built again. This time the app might take a couple of seconds to launch because it reads the entire index.
 
 
 # Searching
@@ -33,9 +37,9 @@ Below is an example of this versatility where info is wanted about the campaign 
 
 
 # Details and configuration
-By default, the tool searches through 10 Falcon BMS manuals - the 6 main manuals in the "Docs\00 BMS Manuals folder" and the -1 and -34 manuals for the F-16 and the F-15. You can adjust which manuals the tool should search by editing the "\Config\ManualList.cfg" file. Note that any modifications of this file requires the index to be rebuilt upon next launch.
+By default, the tool searches through 11 Falcon BMS manuals - the 6 main manuals in the "Docs\00 BMS Manuals folder" and the -1 and -34 manuals for the F-16 and the F-15 and the VR guide document. You can adjust which manuals the tool should search by editing the "\Config\ManualList.cfg" file. Note that any modifications of this file requires the index to be rebuilt upon next launch.
 
-With the standard 10 manuals to search through, the application can require use of up to 500 Mb of RAM while building the index. Subsequent launches require about half of that.
+With the standard 11 manuals to search through, the application can require use of up to 500 Mb of RAM while building the index. Subsequent launches require about half of that.
 
 The 3 suggested browsers (Firefox, Chrome and Edge) have all been tested as able to open a pdf on a certain page from a deep link.
 
