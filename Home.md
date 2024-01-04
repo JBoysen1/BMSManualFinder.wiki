@@ -43,6 +43,8 @@ With the standard 11 manuals to search through, the application can require use 
 
 As from Beta-v6, the app detects installed browsers and sets them up for use with deep-links to manual pages. The Config\Browser.cfg can be used if you would like to add and use a non-installed browser that could not be detected by methods relying on install check. In that case, add a line in the Browser.cfg with information for the extra browser.
 
+Also from Beta-v6 the app writes events to a log-file in the Log\ subfolder. The file can be useful for troubleshooting any issues.
+
 
 # Other resources
 The app has been announced on the Falcon BMS forums - please use that for issue reporting: https://forum.falcon-bms.com/topic/26457/bms-manual-search
