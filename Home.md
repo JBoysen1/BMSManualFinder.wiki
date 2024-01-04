@@ -41,9 +41,13 @@ By default, the tool searches through 11 Falcon BMS manuals - the 6 main manuals
 
 With the standard 11 manuals to search through, the application can require use of up to 500 Mb of RAM while building the index. Subsequent launches require about half of that.
 
-As from Beta-v6, the app detects installed browsers and sets them up for use with deep-links to manual pages. The Config\Browser.cfg can be used if you would like to add and use a non-installed browser that could not be detected by methods relying on install check. In that case, add a line in the Browser.cfg with information for the extra browser.
+As from Beta-v6, the app detects installed browsers and sets them up for use with deep-links to manual pages. It will always include the system default browser and up to 2 other browsers.
+
+The Config\Browser.cfg can be used if you would like to add and use an additional non-installed browser that could not be detected by methods relying on install check. In that case, add a line in the Browser.cfg with information for the extra browser.
 
 Also from Beta-v6 the app writes events to a log-file in the Log\ subfolder. The file can be useful for troubleshooting any issues.
+
+Finally, the app shows a timestamp for when the index was built.
 
 
 # Other resources
