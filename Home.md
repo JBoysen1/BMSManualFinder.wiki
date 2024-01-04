@@ -41,6 +41,12 @@ By default, the tool searches through 11 Falcon BMS manuals - the 6 main manuals
 
 With the standard 11 manuals to search through, the application can require use of up to 500 Mb of RAM while building the index. Subsequent launches require about half of that.
 
+The index is built from the path given on the top left, say, "F:\Falcon BMS 4.37\Docs". Any subfolder below that is scanned for the manuals mentioned in the "\Config\ManualList.cfg" file. 
+
+If running on a machine with BMS installed the app will suggest the Docs subfolder under the BMS install as top-level folder. If running on a machine without BMS, the app is unable to suggest a top-level path so you need to enter one yourself. 
+
+Note that if you have docs under theater installs in BMS that you would like to index for searching, they are not found under the main Docs folder. In this case, you should index from one level higher, basically the BMS main folder "F:\Falcon BMS 4.37" and also add the theater docs filenames to the Config\ManualList.cfg file.
+
 As from Beta-v6, the app detects installed browsers and sets them up for use with deep-links to manual pages. It will always include the system default browser and up to 2 other browsers.
 
 The Config\Browser.cfg can be used if you would like to add and use an additional non-installed browser that could not be detected by methods relying on install check. In that case, add a line in the Browser.cfg with information for the extra browser.
