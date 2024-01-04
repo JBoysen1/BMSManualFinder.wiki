@@ -3,6 +3,9 @@ If you have ever wanted to be able to search through the set of Falcon BMS manua
 
 Search for words or phrases or use "fuzzy" search to locate sections that contain your choice of keywords. Search results tell you what page in what manual to look up. Or why not simply press the link to open the page in a browser of your choice.
 
+![image](https://github.com/JBoysen1/BMSManualFinder/assets/19960057/c11b781b-43a6-4915-a2b2-9dff2cc8d1a0)
+
+
 ![image](https://github.com/JBoysen1/BMSManualFinder/assets/19960057/22c0ad2b-74d2-4b17-b635-a7d3629c4fb5)
 
 
