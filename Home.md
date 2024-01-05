@@ -9,15 +9,19 @@ Search for words or phrases or use "fuzzy" search to locate sections that contai
 # Installation
 Find releases here: https://github.com/JBoysen1/BMSManualFinder/releases/tag/v1.0-beta.6
 
-There are two .zip downloads. The smaller is the recommended one. The larger "standalone" version is for the case where launching gives a .NET Desktop Runtime message like
-
-![image](https://github.com/JBoysen1/BMSManualFinder/assets/19960057/a0d3a47c-72d4-4517-9177-cb55e95d856d)
+There are two .zip downloads under Assets. Choose the BMSManualFinder_beta6.zip (the smaller one).
 
 With either download, extract (unzip) to any location. Do try and avoid C:\Program Files\ or C:\Program Files (86)\\, since this will require always running with admin rights (elevation).
 
 
 # First launch
-Run the application "BMSManualFinder.exe"
+Run the application "BMSManualFinder.exe". 
+
+if launching gives a .NET Desktop Runtime message like
+
+![image](https://github.com/JBoysen1/BMSManualFinder/assets/19960057/a0d3a47c-72d4-4517-9177-cb55e95d856d)
+
+download the larger "standalone" version from Assets. It comes with all necessary runtimes included. 
 
 The first time the program is run, an index needs to be built. Check the path on the upper left. If you have BMS installed, the path should be pre-filled and valid. If you run on a separate machine with the BMS Docs copied over, please fill out the path to the BMS Docs Folder of your choice.
 
