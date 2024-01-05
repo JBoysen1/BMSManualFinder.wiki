@@ -58,7 +58,7 @@ The index is built from the path given on the top left, say, "F:\Falcon BMS 4.37
 ## Location of Docs
 If running on a machine with BMS installed the app will suggest the Docs subfolder under the BMS install as top-level folder. If running on a machine without BMS, the app is unable to suggest a top-level path so you need to enter one yourself. 
 
-Note that if you have docs under theater installs in BMS that you would like to index for searching, they are not found under the main Docs folder. In this case, you should index from one level higher, basically the BMS main folder "F:\Falcon BMS 4.37" and also add the theater docs filenames to the Config\ManualList.cfg file.
+Note that if you have docs under theater installs in BMS that you would like to index for searching, they are not found under the main Docs folder. In this case, you should index from one level higher, basically the BMS main folder "F:\Falcon BMS 4.37" and also add the theater docs filenames to the Config\ManualList.cfg file to get them included in the index.
 
 ## Browsers
 As from Beta-v6, the app detects installed browsers and sets them up for use with deep-links to manual pages. It will always include the system default browser and up to 2 other browsers.
