@@ -9,7 +9,11 @@ Search for words or phrases or use "fuzzy" search to locate sections that contai
 # Installation
 Find releases here: https://github.com/JBoysen1/BMSManualFinder/releases/tag/v1.0-beta.6
 
-Extract (unzip) to any location. Do try and avoid C:\Program Files\ or C:\Program Files (86)\\, since this will require always running with admin rights (elevation).
+There are two .zip downloads. The smaller is the recommended one. The larger "standalone" version is for the case where launching gives a .NET Desktop Runtime message like
+
+![image](https://github.com/JBoysen1/BMSManualFinder/assets/19960057/a0d3a47c-72d4-4517-9177-cb55e95d856d)
+
+With either download, extract (unzip) to any location. Do try and avoid C:\Program Files\ or C:\Program Files (86)\\, since this will require always running with admin rights (elevation).
 
 
 # First launch
