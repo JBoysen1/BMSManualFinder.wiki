@@ -21,7 +21,7 @@ Then press the Build Index button and wait for an "Index OK" message - it should
 
 
 # Next launch
-If the index was built as part of first launch, the index is ready and does not need to be built again. This time the app might take a couple of seconds to launch because it Loads the index first.
+If the index was built as part of first launch, the index is ready and does not need to be built again. This time the app might take a couple of seconds to launch because it loads the index first.
 
 
 # Searching
