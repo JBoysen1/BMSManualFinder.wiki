@@ -17,15 +17,15 @@ With either download, extract (unzip) to any location. Do try and avoid C:\Progr
 # First launch
 Run the application "BMSManualFinder.exe". 
 
-if launching gives a .NET Desktop Runtime message like
+The first time the program is run, an index needs to be built. Check the path on the upper left. If you have BMS installed, the path should be pre-filled and valid. If you run on a separate machine with the BMS Docs copied over, please fill out the path to the BMS Docs Folder of your choice.
+
+Then press the Build Index button and wait for an "Index OK" message - it should take no more than 30-40 seconds.
+
+If launching gives a .NET Desktop Runtime message like
 
 ![image](https://github.com/JBoysen1/BMSManualFinder/assets/19960057/a0d3a47c-72d4-4517-9177-cb55e95d856d)
 
 download the larger "standalone" version from Assets. It comes with all necessary runtimes included. 
-
-The first time the program is run, an index needs to be built. Check the path on the upper left. If you have BMS installed, the path should be pre-filled and valid. If you run on a separate machine with the BMS Docs copied over, please fill out the path to the BMS Docs Folder of your choice.
-
-Then press the Build Index button and wait for an "Index OK" message - it should take no more than 30-40 seconds.
 
 
 # Next launch
