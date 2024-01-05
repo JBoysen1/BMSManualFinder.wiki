@@ -37,13 +37,18 @@ Below is an example of this versatility where info is wanted about the campaign 
 
 
 # Details and configuration
+
 The BMS docs do not change between releases, so each time a new release or hotfix comes out we just need to rebuild the index once to be up-to-date until next release.
 
-By default, the tool searches through 11 Falcon BMS manuals - the 6 main manuals in the "Docs\00 BMS Manuals folder" and the -1 and -34 manuals for the F-16 and the F-15 and the VR guide document. You can adjust which manuals the tool should search by editing the "\Config\ManualList.cfg" file. Note that any modifications of this file requires the index to be rebuilt upon next launch.
+## Manuals covered by the app
+
+By default, the tool searches through 11 Falcon BMS manuals - the 6 main manuals in the "Docs\00 BMS Manuals folder" and the -1 and -34 manuals for the F-16 and the F-15 and the VR guide document.
+
+It can be adjusted which manuals the tool should search by editing the "\Config\ManualList.cfg" file. Note that any modifications of this file requires the index to be rebuilt upon next launch.
 
 With the standard 11 manuals to search through, the application can require use of up to 500 Mb of RAM while building the index. Subsequent launches require about half of that.
 
-## Custom edits
+## Custom edits to manuals
 In case anyone does custom edits of the manuals, searching that text should work too. So if you add something to “TO 1F-16CMAM-1 BMS.pdf” and leave the edited version under the Docs tree, the indexing will pick that up. That enables you to search for your own custom text afterwards in the app.
 
 Another approach could be to make an own copy of, say, “TO 1F-16CMAM-1 BMS.pdf”, edit it and rename it to “TO 1F-16CMAM-1 BMS Custom.pdf” and leave it somewhere under the Docs tree. Then just add that new filename to Manual.Cfg and you should be good to go.
