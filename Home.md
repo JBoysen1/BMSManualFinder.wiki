@@ -25,7 +25,7 @@ If launching gives a .NET Desktop Runtime message like
 
 ![image](https://github.com/JBoysen1/BMSManualFinder/assets/19960057/a0d3a47c-72d4-4517-9177-cb55e95d856d)
 
-You should download the larger "standalone" version from Assets. It comes with all necessary runtimes included. 
+you should download the larger "standalone" version of the app from Assets. It comes with all necessary runtimes included. 
 
 
 # Next launch
