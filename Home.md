@@ -57,9 +57,9 @@ It can be adjusted which manuals the tool should search by editing the "\Config\
 With the standard 11 manuals to search through, the application can require use of up to 500 Mb of RAM while building the index. Subsequent launches require about half of that.
 
 ## Custom edits to manuals
-In case anyone does custom edits of the manuals, searching that text can work too. So if you add something to “TO 1F-16CMAM-1 BMS.pdf” and leave the edited version under the Docs tree, the indexing will pick that up. That enables you to search for your own custom text afterwards in the app.
+In case anyone does custom edits of the manuals, searching that text can work too. So if you add something to “TO 1F-16CMAM-1 BMS.pdf” and leave the edited version under the Docs tree, rebuild the index to include that. That enables you to search for your own custom text afterwards in the app.
 
-Another approach could be to make an own copy of, say, “TO 1F-16CMAM-1 BMS.pdf”, edit it and rename it to “TO 1F-16CMAM-1 BMS Custom.pdf” and leave it somewhere under the Docs tree. Then just add that new filename to Manual.Cfg and you should be good to go.
+Another approach could be to make an own copy of, say, “TO 1F-16CMAM-1 BMS.pdf”, edit it and rename it to “TO 1F-16CMAM-1 BMS Custom.pdf” and leave it somewhere under the Docs tree. Then just add that new filename to Manual.Cfg, rebuild the index and you should be good to go.
 
 ## Location of Docs
 
