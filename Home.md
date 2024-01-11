@@ -9,7 +9,7 @@ Search for words or phrases or use "fuzzy" search to locate sections that contai
 # Installation
 Find releases here: https://github.com/JBoysen1/BMSManualFinder/releases/tag/v1.0-beta.6
 
-There are two .zip downloads under Assets. Choose the smaller one, BMSManualFinder_beta6.zip.
+There are two .zip downloads under Assets. Choose the smaller one, BMSManualFinder_beta6.zip. (The larger one is relevant only as a workaround, see below).
 
 With either download, extract (unzip) to any location. Do try and avoid C:\Program Files\ or C:\Program Files (86)\\, since this will require always running with admin rights (elevation).
 
