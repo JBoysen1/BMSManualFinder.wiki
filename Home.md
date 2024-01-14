@@ -7,7 +7,7 @@ Search for words or phrases or use "fuzzy" search to locate sections that contai
 
 
 # Installation
-Find releases here: https://github.com/JBoysen1/BMSManualFinder/releases/tag/v1.0-beta.6
+Find releases here: https://github.com/JBoysen1/BMSManualFinder/releases/tag/v1.0-beta.7
 
 There are two .zip downloads under Assets. Choose the smaller one, BMSManualFinder_beta6.zip. (The larger one is relevant only as a workaround, see below).
 
@@ -50,11 +50,11 @@ The BMS docs do not change between releases, so each time a new release or hotfi
 
 ## Manuals covered by the app
 
-By default, the tool searches through 11 Falcon BMS manuals - the 6 main manuals in the "Docs\00 BMS Manuals folder" and the -1 and -34 manuals for the F-16 and the F-15 and the VR guide document.
+By default, the tool searches through 12 Falcon BMS manuals - the 6 main manuals in the "Docs\00 BMS Manuals folder", the -1 and -34 manuals for the F-16 and the F-15, the brevity guide and the VR guide document.
 
-It can be adjusted which manuals the tool should search by editing the "\Config\ManualList.cfg" file. Note that any modifications of this file requires the index to be rebuilt upon next launch.
+Which manuals the tool should search can be customized by editing the "\Config\ManualList.cfg" file. Note that any modifications of this file requires the index to be rebuilt upon next launch.
 
-With the standard 11 manuals to search through, the application can require use of up to 500 Mb of RAM while building the index. Subsequent launches require about half of that.
+With the standard 12 manuals to search through, the application can require use of up to 500 Mb of RAM while building the index. Subsequent launches require about half of that.
 
 ## Custom edits to manuals
 In case anyone does custom edits of the manuals, searching that text can work too. So if you add something to “TO 1F-16CMAM-1 BMS.pdf” and leave the edited version under the Docs tree, rebuild the index to include that. That enables you to search for your own custom text afterwards in the app.
